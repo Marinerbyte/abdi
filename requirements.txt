@@ -1,0 +1,7 @@
+
+fastapi
+uvicorn
+gunicorn
+uvicorn-worker
+python-telegram-bot==21.10
+groq
